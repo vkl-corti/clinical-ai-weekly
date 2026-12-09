@@ -1,154 +1,137 @@
 {
-  "weekOf": "2026-11-23",
+  "weekOf": "2026-12-07",
   "stories": [
     {
-      "title": "FDA clears AI that predicts 5-year breast cancer risk from mammograms",
+      "title": "FDA hires an independent watchdog to check how AI devices perform in real hospitals",
+      "dek": "The FDA's device division has contracted ECRI, a US nonprofit patient-safety organisation best known for independent testing of medical equipment, to track how cleared AI tools actually perform once hospitals use them.",
       "category": "Regulation",
-      "url": "https://www.mobihealthnews.com/news/deephealth-wins-fda-clearance-ai-tool-predicts-cancer-risk",
-      "source": "MobiHealthNews",
-      "date": "2026-11-24",
-      "evidence": {
-        "level": 5,
-        "label": "FDA 510(k) clearance",
-        "detail": "65k-mammogram validation, no accuracy figures published"
-      },
-      "setting": "Breast screening · radiology",
-      "horizon": "Now (US)",
+      "url": "https://www.mddionline.com/artificial-intelligence/ecri-lands-fda-contract-to-track-real-world-ai-device-performance",
+      "source": "MD+DI",
+      "date": "2026-12-03",
+      "evidence": { "level": 1, "label": "Regulatory announcement", "detail": "no hospitals, budget or timetable named yet" },
+      "setting": "All specialties · any FDA-cleared AI device",
+      "horizon": "1–3 years",
       "bullets": [
-        "Works on images already taken, so no extra scan or questionnaire is needed; the output is a risk score, not a finding",
-        "Validated on 65,000+ screening mammograms from 10 US sites, with consistent performance reported in Black women and dense breasts; no accuracy numbers released",
-        "Not a cancer detector, no outcome data yet, and not the first: rival Clairity's tool for standard 2D mammograms won FDA De Novo authorization in May 2025"
+        "ECRI will recruit US hospitals (through March 2027) and analyse 12 months of real-world performance data from the AI devices they use",
+        "Results go into public dashboards and independent lab tests of selected devices, so hospitals and clinicians can see problems, not just vendors",
+        "The FDA has cleared more than 1,600 AI devices, mostly on pre-market data; until now almost nobody systematically checked them after launch"
       ],
-      "why": "Image-based risk could replace questionnaire models like Tyrer-Cuzick when deciding who needs supplemental MRI or shorter screening intervals.",
-      "question": "If AI flagged high 5-year risk on a normal mammogram, what would you do differently, and what evidence would you want first?",
+      "why": "For the first time clinicians may get independent evidence of whether an AI tool still works in a population like theirs, instead of relying on the vendor's launch study.",
+      "question": "Would you trust an AI tool more if an independent body published its real-world error rate, and who should do that in Europe?",
       "terms": [
-        {
-          "term": "Tyrer-Cuzick",
-          "def": "The standard breast cancer risk calculator (also called IBIS), filled in from a questionnaire: age, family history, reproductive and hormonal history, and breast density. In the US, a lifetime risk of 20% or more usually qualifies a woman for annual screening MRI."
-        },
-        {
-          "term": "510(k) vs De Novo",
-          "def": "The two main FDA routes for devices. 510(k): 'substantially equivalent' to a device already on the market, needs less clinical evidence. De Novo: a genuinely new kind of device, needs more."
-        }
-      ],
-      "dek": "DeepHealth, the AI subsidiary of US outpatient-imaging chain RadNet, makes Mammo Risk: software that reads a woman's routine 3D mammogram and estimates her chance of developing breast cancer over the next 3–5 years."
+        { "term": "Post-market surveillance", "def": "Monitoring a device after it is approved and in use, like pharmacovigilance for drugs. AI needs it because performance can drift when patients, scanners or workflows change from those in the original study." }
+      ]
     },
     {
-      "title": "AI-designed drugs are genuinely outperforming in Phase II",
+      "title": "AI caught at least 97% of urgent patient messages, and a hospital-run model kept up",
+      "dek": "Researchers at Mass General Brigham, the Harvard-affiliated Boston hospital system, tested six AI language models on 1,303 real patient portal messages to see whether they could spot the urgent ones (npj Digital Medicine).",
       "category": "Research",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-drug-developers-post-higher-trial-success-as-deals-hit-46-billion/",
-      "source": "PYMNTS",
-      "date": "2026-11-23",
+      "url": "https://news.massgeneralbrigham.org/en/ai-tools-accurately-flag-urgent-portal-messages-from-patients",
+      "source": "Mass General Brigham",
+      "date": "2026-12-02",
+      "evidence": { "level": 3, "label": "Retrospective study", "detail": "1,303 messages, physician labels as reference, not used in care" },
+      "setting": "Primary care · neurology outpatients · patient messages",
+      "horizon": "1–3 years",
       "bullets": [
-        "Oliver Wyman analysis: AI-native drug developers progressed 45% of Phase II programs successfully, vs 29% for the broader sector (46-program sample)",
-        "AI drug discovery investment and licensing deals hit $46 billion in H1 2026 — after $43B in 2025 and just $12B in 2024",
-        "Money is following results: the data suggests AI-designed pipelines have measurable, trial-level signal — not just hype"
+        "Four of six models caught at least 97% of messages physicians rated urgent; GPT-5 (the model behind ChatGPT) missed none of 134 urgent primary-care messages, while an older keyword-style method missed 74",
+        "Gemma 3, a free model running on the hospital's own servers, performed about as well as the commercial cloud models",
+        "The catch: the most sensitive models also flagged 39–52% of routine messages as urgent, and the best model changed between clinics"
       ],
-      "why": "AI-native pharma pipelines are scaling fast — clinical teams will increasingly see AI-designed drugs in trials and eventually in practice.",
-      "evidence": {
-        "level": 2,
-        "label": "Consultancy analysis",
-        "detail": "46 programs, not peer-reviewed"
-      },
-      "setting": "Drug development · Phase II trials",
-      "horizon": "5+ years to approved drugs",
+      "why": "Message triage could shorten the time to act on a patient writing about chest pain or a seizure, but only if false alarms don't simply move the inbox burden elsewhere.",
+      "question": "How many false 'urgent' flags would you accept per day to be sure no truly urgent message waits until tomorrow?",
       "terms": [
-        {
-          "term": "AI-designed drug",
-          "def": "An ordinary medicine (pill or biologic) where machine-learning models helped choose the target or design the molecule. It passes the same trials and approval as any drug: 'AI' describes how it was found, not how it works."
-        }
-      ],
-      "question": "Would knowing a drug was AI-designed change how you read its trial data?",
-      "dek": "Consulting firm Oliver Wyman compared drug candidates from 'AI-native' biotechs, companies built around machine-learning drug design, with the rest of the industry and found more of them pass mid-stage trials."
+        { "term": "On-premise vs cloud model", "def": "Cloud: the AI runs on a tech company's servers, so patient data leaves the hospital under contract. On-premise: it runs on the hospital's own computers, so data stays in-house. That matters for GDPR and for smaller hospitals." }
+      ]
     },
     {
-      "title": "GPT-6.2 Astra ships to harsh reviews — but tops the med-chemistry benchmark",
-      "category": "Frontier",
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "source": "OpenAI / Writingmate weekly digest",
-      "date": "2026-11-20",
+      "title": "Duke's AI voice agent cut calls reaching oncology triage nurses from 75% to 26%",
+      "dek": "Duke Cancer Institute in North Carolina tested Sage, a phone-answering AI from start-up Ellipsis Health that asks patients why they are calling and routes them to the right person, and will now roll it out to all eight sites.",
+      "category": "Product",
+      "url": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/",
+      "source": "Healthcare Dive",
+      "date": "2026-12-03",
+      "evidence": { "level": 1, "label": "Pilot results reported by hospital and vendor", "detail": "3-month pilot, not independently verified" },
+      "setting": "Oncology · outpatient nurse phone triage",
+      "horizon": "Now (US, go-live Feb 2027)",
       "bullets": [
-        "OpenAI released GPT-6.2 Astra and Sol on Nov 17; early reception was sharply negative — one prominent tester called it the 'worst model OpenAI has ever released'",
-        "Yet on MedChemBench (a 99-item medicinal-chemistry task set) Astra earned 84.5% — a leading score, though the benchmark itself cautions it does not prove real drug-discovery capability",
-        "Google answered Nov 18 with Gemini 4 Neon at $3/$15 per million tokens and a one-million-token context window — the price war continues"
+        "Calls sent straight to triage nurses fell from 75% to 26%; Duke estimates about 7,200 nurse hours saved a year",
+        "Before scaling, staff called in trying to trip it up with different tones and trigger words, and it passed Duke's own AI governance review",
+        "It only runs in business hours, so a human is always available; symptom calls are handed to a nurse, not answered by the AI"
       ],
-      "why": "Frontier labs now ship medical-science benchmarks alongside each release — a clear signal of where they think the value is heading.",
-      "evidence": {
-        "level": 2,
-        "label": "Vendor benchmark",
-        "detail": "99 test items"
-      },
-      "setting": "Research · drug discovery",
-      "horizon": "Not clinical yet",
+      "why": "Phone lines are where sick oncology patients first reach the hospital: freeing nurses from scheduling calls could mean faster answers for patients with fever or new symptoms.",
+      "question": "Which of our phone lines or front-desk tasks would you trust an AI to answer first, and which never?",
       "terms": [
-        {
-          "term": "Tokens & context window",
-          "def": "A token is ~¾ of a word; models are priced per million tokens. The context window is how much the model can read at once: 1M tokens ≈ 750,000 words, enough for many complete patient records."
-        }
+        { "term": "AI agent", "def": "AI that does a task step by step rather than only answering a question: here it holds a conversation, decides why the patient is calling and transfers the call. Agents act, so errors have consequences." }
+      ]
+    },
+    {
+      "title": "Google releases MedGemma 2, a free medical AI that can look things up in the patient record",
+      "dek": "Google has published MedGemma 2, a free medical AI model that hospitals and developers can download and run on their own servers or even a laptop, built to search records, calculate scores and cite guidelines.",
+      "category": "Frontier",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "source": "Google Research",
+      "date": "2026-12-03",
+      "evidence": { "level": 2, "label": "Vendor benchmark", "detail": "self-reported, no head-to-head vs closed models" },
+      "setting": "Tool for developers · EHR search · decision support",
+      "horizon": "Not clinical yet",
+      "bullets": [
+        "Can pull data from the patient record, compute clinical scores with code, and quote the guideline passage it used so a clinician can check it",
+        "Google reports 86% on a test of record-searching tasks, vs 81% for its general model; the scores are self-reported",
+        "Google's own model card says it is not clinical-grade: hospitals must adapt and validate it before any use with patients"
       ],
-      "question": "What would convince you an AI model is clinically competent: a benchmark score, or something else?",
-      "dek": "OpenAI, the maker of ChatGPT, released its newest model, GPT-6.2 Astra. Testers panned it for everyday use, but it topped MedChemBench, a test of medicinal-chemistry knowledge; Google's rival model Gemini launched the next day."
+      "why": "Free, locally run models make it realistic for a single hospital to build its own record-search or scoring assistant without sending data to a US cloud.",
+      "question": "If a free model can run inside our own network, what is still missing before we would use it at the bedside?",
+      "terms": [
+        { "term": "Open model", "def": "An AI model whose files are published, so anyone can download, inspect, adapt and run it on their own hardware for free, unlike ChatGPT or Claude, which you can only reach over the internet." }
+      ]
     }
   ],
   "briefs": [
     {
-      "title": "Anthropic's $2 trillion Nasdaq debut, the largest IPO on record",
-      "category": "Frontier",
-      "url": "https://www.reuters.com/business/anthropic-ipo-prospectus-shows-key-executives-board-2026-11-19/",
-      "source": "Reuters",
-      "date": "2026-11-19",
-      "note": "The maker of Claude, a model many clinical AI tools are built on, is now public and heavily capitalized. No direct patient impact."
+      "title": "Humana and Ochsner test AI that can approve prior authorisation automatically",
+      "category": "Product",
+      "url": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
+      "source": "Healthcare Dive",
+      "date": "2026-12-04",
+      "note": "US insurer Humana and Louisiana hospital system Ochsner use AI on both sides: one gathers the chart data, the other checks it against coverage rules, for spine surgery, pain injections and cardiac catheterisation."
     },
     {
-      "title": "FDA clears a2z-Omni-Triage: abdomen-pelvis CT triage flagging nine findings",
-      "category": "Regulation",
-      "url": "https://www.itnonline.com/content/a2z-radiology-receives-fda-approval-a2z-omni-triage",
-      "source": "ITN",
-      "date": "2026-11-19",
-      "note": "A triage tool reorders the reading worklist so suspected urgent findings are read first. It doesn't make the diagnosis."
+      "title": "AI screens patients for clinical trials during the visit",
+      "category": "Product",
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3418262/0/en/knowtex-brings-clinical-trials-to-the-exam-room-first-ai-tool-to-screen-and-match-patients-at-the-point-of-care.html",
+      "source": "Knowtex via GlobeNewswire",
+      "date": "2026-12-09",
+      "note": "Scribe start-up Knowtex says its tool checked 15,000+ patients against open trials in a month and found 400+ eligible. Company figures, not verified."
     },
     {
-      "title": "Chat 4 Heart trial: patients want health chatbots tailored to their own lives",
-      "category": "Research",
-      "url": "https://rethinkingclinicaltrials.org/news/november-23-2026-patients-say-user-friendliness-and-tailored-content-key-for-ai-chatbots-in-chat-4-heart-health-study/",
-      "source": "NIH Collaboratory",
-      "date": "2026-11-23",
-      "note": "Qualitative study within an NIH trial: ease of use and messages fitted to personal and cultural context mattered most."
+      "title": "72% of US medical groups ask patients before using an AI scribe",
+      "category": "Policy",
+      "url": "https://www.mgma.com/mgma-stat/most-medical-groups-get-patient-consent-before-using-ai-scribes",
+      "source": "MGMA",
+      "date": "2026-12-01",
+      "note": "A poll of 318 practice leaders by MGMA, the US association of practice managers: 12% don't ask. Lawsuits over recordings without consent are pending in California."
     }
   ],
   "signals": [
     {
-      "title": "AI is now auditing the medical literature itself",
-      "note": "An MIT / Dana-Farber team used language models to review nearly 4,000 clinical prediction papers (Nature Medicine) and found that sharing code is still uncommon.",
-      "later": "AI-assisted peer review and reproducibility checks could change which studies we trust, and feeds into a new reporting guideline (TRIPOD-Code).",
-      "url": "https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119",
-      "source": "MIT News",
-      "date": "2026-11-19"
+      "title": "A 'flight recorder' for medical AI",
+      "note": "A Harvard-led team across 54 institutions published MedLog in Nature: a free, standard way to log every decision an AI tool makes in a hospital. Tested in four health systems, it exposed behaviour even the developers had missed.",
+      "later": "If hospitals adopt a shared log, comparing AI tools and spotting drift becomes routine, which is exactly what the FDA's new monitoring effort needs.",
+      "url": "https://hms.harvard.edu/news/monitoring-medical-ai-real-world",
+      "source": "Harvard Medical School",
+      "date": "2026-12-08"
     },
     {
-      "title": "Physicians report AI shaping their conversations with patients",
-      "note": "A Spherix survey of 396 U.S. physicians describes AI's growing influence on clinical decisions and on what patients bring into the consultation.",
-      "later": "Patients arriving with an AI 'second opinion' may become routine, and consultations will need a way to handle it.",
-      "url": "https://www.globenewswire.com/news-release/2026/11/23/3408655/0/en/spherix-global-insights-research-reveals-growing-influence-of-ai-on-clinical-decisions-and-patient-physician-conversations.html",
-      "source": "Spherix via GlobeNewswire",
-      "date": "2026-11-23"
+      "title": "Nature Medicine asks: is medicine ready for AI that acts on its own?",
+      "note": "A feature on AI agents moving from drug discovery into hospital workflows, and the open questions about oversight, safety and who is accountable when one makes a mistake.",
+      "later": "Three of this week's stories are agents. Accountability rules will decide how far they get into direct patient care.",
+      "url": "https://www.nature.com/articles/s41591-026-04795-8",
+      "source": "Nature Medicine",
+      "date": "2026-12-03"
     }
   ],
   "glossary": [
-    {
-      "term": "IPO",
-      "def": "Initial public offering: a private company sells shares on a stock exchange for the first time. It raises cash and requires public, audited reporting, so outsiders learn far more about how the company works and earns money."
-    },
-    {
-      "term": "TRIPOD",
-      "def": "The standard reporting checklist for studies of clinical prediction models, the equivalent of CONSORT for trials. TRIPOD-Code would add rules for sharing the analysis code."
-    }
+    { "term": "Prior authorisation", "def": "In the US, insurers must approve many tests and procedures before they happen. It delays care and costs clinicians hours each week, which is why it is a prime target for automation." }
   ],
-  "knownNames": [
-    "MIT",
-    "Dana-Farber",
-    "Omni-Triage",
-    "MedChemBench"
-  ],
-  "palette": "xyva"
+  "knownNames": ["GPT", "ChatGPT", "MGMA", "MedLog", "Harvard", "Mass General Brigham", "Duke", "Google", "GPT-5", "Nature", "Nature Medicine", "npj Digital Medicine"]
 }

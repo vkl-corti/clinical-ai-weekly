@@ -2,13 +2,33 @@
   "urls": [
     "https://www.pymnts.com/news/artificial-intelligence/2026/ai-drug-developers-post-higher-trial-success-as-deals-hit-46-billion/",
     "https://www.reuters.com/business/anthropic-ipo-prospectus-shows-key-executives-board-2026-11-19/",
-    "https://openai.com/index/introducing-gpt-6-2-astra-sol"
+    "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+    "https://www.mddionline.com/artificial-intelligence/ecri-lands-fda-contract-to-track-real-world-ai-device-performance",
+    "https://news.massgeneralbrigham.org/en/ai-tools-accurately-flag-urgent-portal-messages-from-patients",
+    "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/",
+    "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+    "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
+    "https://www.globenewswire.com/news-release/2026/12/09/3418262/0/en/knowtex-brings-clinical-trials-to-the-exam-room-first-ai-tool-to-screen-and-match-patients-at-the-point-of-care.html",
+    "https://www.mgma.com/mgma-stat/most-medical-groups-get-patient-consent-before-using-ai-scribes",
+    "https://hms.harvard.edu/news/monitoring-medical-ai-real-world",
+    "https://www.nature.com/articles/s41591-026-04795-8"
   ],
   "weeks": {
     "2026-11-23": [
       "AI-designed drugs outperform in Phase II (Oliver Wyman)",
       "Anthropic $2T Nasdaq debut",
       "GPT-6.2 Astra ships; tops MedChemBench"
+    ],
+    "2026-12-07": [
+      "FDA hires an independent watchdog to check how AI devices perform in real hospitals",
+      "AI caught at least 97% of urgent patient messages, and a hospital-run model kept up",
+      "Duke's AI voice agent cut calls reaching oncology triage nurses from 75% to 26%",
+      "Google releases MedGemma 2, a free medical AI that can look things up in the patient record",
+      "Humana and Ochsner test AI that can approve prior authorisation automatically",
+      "AI screens patients for clinical trials during the visit",
+      "72% of US medical groups ask patients before using an AI scribe",
+      "A 'flight recorder' for medical AI",
+      "Nature Medicine asks: is medicine ready for AI that acts on its own?"
     ]
   }
 }
