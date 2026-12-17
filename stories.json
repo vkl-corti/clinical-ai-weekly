@@ -1,137 +1,158 @@
 {
-  "weekOf": "2026-12-07",
+  "weekOf": "2026-12-14",
   "stories": [
     {
-      "title": "FDA hires an independent watchdog to check how AI devices perform in real hospitals",
-      "dek": "The FDA's device division has contracted ECRI, a US nonprofit patient-safety organisation best known for independent testing of medical equipment, to track how cleared AI tools actually perform once hospitals use them.",
+      "title": "FDA approves the first blood test that screens for many cancers at once",
+      "dek": "The FDA has approved Galleri, a prescription blood test from US company Grail for adults 50 and older: it looks for DNA that tumours shed into the blood and uses machine learning to flag, and guess the origin of, roughly 100 cancer types from a single draw.",
       "category": "Regulation",
-      "url": "https://www.mddionline.com/artificial-intelligence/ecri-lands-fda-contract-to-track-real-world-ai-device-performance",
-      "source": "MD+DI",
-      "date": "2026-12-03",
-      "evidence": { "level": 1, "label": "Regulatory announcement", "detail": "no hospitals, budget or timetable named yet" },
-      "setting": "All specialties · any FDA-cleared AI device",
-      "horizon": "1–3 years",
+      "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "source": "FDA",
+      "date": "2026-12-15",
+      "evidence": { "level": 5, "label": "Regulatory approval", "detail": "based on PATHFINDER 2 (~35,000 adults) and the NHS-Galleri trial (>140,000)" },
+      "setting": "Cancer screening · symptom-free adults 50+",
+      "horizon": "Now (US, prescription only)",
       "bullets": [
-        "ECRI will recruit US hospitals (through March 2027) and analyse 12 months of real-world performance data from the AI devices they use",
-        "Results go into public dashboards and independent lab tests of selected devices, so hospitals and clinicians can see problems, not just vendors",
-        "The FDA has cleared more than 1,600 AI devices, mostly on pre-market data; until now almost nobody systematically checked them after launch"
+        "It caught about a third of the cancers present: 35% in PATHFINDER 2, 32% in the NHS-Galleri trial, with better pick-up at later stages and for tumours with no routine screening test",
+        "Specificity was the selling point: 99.8–99.9% of cancer-free people got a correct negative, and 77% of positive results were confirmed as cancer",
+        "Whether it reduces cancer deaths is unproven; it is not in any screening guideline, and a negative result does not rule out cancer"
       ],
-      "why": "For the first time clinicians may get independent evidence of whether an AI tool still works in a population like theirs, instead of relying on the vendor's launch study.",
-      "question": "Would you trust an AI tool more if an independent body published its real-world error rate, and who should do that in Europe?",
+      "why": "Patients will ask about a 'cancer blood test'. The honest answer: a clear negative is reassuring but misses about two-thirds of cancers, and any positive starts a diagnostic work-up whose value depends on how carefully we use the test.",
+      "question": "If a patient asks for this test, how would you explain what a negative result does — and does not — mean?",
       "terms": [
-        { "term": "Post-market surveillance", "def": "Monitoring a device after it is approved and in use, like pharmacovigilance for drugs. AI needs it because performance can drift when patients, scanners or workflows change from those in the original study." }
+        { "term": "Multi-cancer detection test", "def": "A blood test that screens for many cancers at once by spotting tumour DNA or other signals in the blood, instead of screening one cancer at a time (mammography, colonoscopy). Galleri is the first to be approved, not the first to exist." }
       ]
     },
     {
-      "title": "AI caught at least 97% of urgent patient messages, and a hospital-run model kept up",
-      "dek": "Researchers at Mass General Brigham, the Harvard-affiliated Boston hospital system, tested six AI language models on 1,303 real patient portal messages to see whether they could spot the urgent ones (npj Digital Medicine).",
-      "category": "Research",
-      "url": "https://news.massgeneralbrigham.org/en/ai-tools-accurately-flag-urgent-portal-messages-from-patients",
-      "source": "Mass General Brigham",
-      "date": "2026-12-02",
-      "evidence": { "level": 3, "label": "Retrospective study", "detail": "1,303 messages, physician labels as reference, not used in care" },
-      "setting": "Primary care · neurology outpatients · patient messages",
-      "horizon": "1–3 years",
-      "bullets": [
-        "Four of six models caught at least 97% of messages physicians rated urgent; GPT-5 (the model behind ChatGPT) missed none of 134 urgent primary-care messages, while an older keyword-style method missed 74",
-        "Gemma 3, a free model running on the hospital's own servers, performed about as well as the commercial cloud models",
-        "The catch: the most sensitive models also flagged 39–52% of routine messages as urgent, and the best model changed between clinics"
-      ],
-      "why": "Message triage could shorten the time to act on a patient writing about chest pain or a seizure, but only if false alarms don't simply move the inbox burden elsewhere.",
-      "question": "How many false 'urgent' flags would you accept per day to be sure no truly urgent message waits until tomorrow?",
-      "terms": [
-        { "term": "On-premise vs cloud model", "def": "Cloud: the AI runs on a tech company's servers, so patient data leaves the hospital under contract. On-premise: it runs on the hospital's own computers, so data stays in-house. That matters for GDPR and for smaller hospitals." }
-      ]
-    },
-    {
-      "title": "Duke's AI voice agent cut calls reaching oncology triage nurses from 75% to 26%",
-      "dek": "Duke Cancer Institute in North Carolina tested Sage, a phone-answering AI from start-up Ellipsis Health that asks patients why they are calling and routes them to the right person, and will now roll it out to all eight sites.",
+      "title": "Utah renews the first state program letting AI renew prescriptions",
+      "dek": "Utah's AI policy office has extended for a second year its deal with Doctronic, a start-up whose AI interviews patients, checks their pharmacy record and recommends renewing chronic prescriptions — a physician still reviews every renewal for now.",
       "category": "Product",
-      "url": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/",
-      "source": "Healthcare Dive",
-      "date": "2026-12-03",
-      "evidence": { "level": 1, "label": "Pilot results reported by hospital and vendor", "detail": "3-month pilot, not independently verified" },
-      "setting": "Oncology · outpatient nurse phone triage",
-      "horizon": "Now (US, go-live Feb 2027)",
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/doctronic-renews-utah-ai-sandbox-deal-eyes-greater-ai-autonomy-2027",
+      "source": "Fierce Healthcare",
+      "date": "2026-12-16",
+      "evidence": { "level": 1, "label": "Pilot results reported by company and state", "detail": "small first-year sample, physician-reported agreement" },
+      "setting": "Primary care · renewals for chronic conditions",
+      "horizon": "Now (Utah only, US)",
       "bullets": [
-        "Calls sent straight to triage nurses fell from 75% to 26%; Duke estimates about 7,200 nurse hours saved a year",
-        "Before scaling, staff called in trying to trip it up with different tones and trigger words, and it passed Duke's own AI governance review",
-        "It only runs in business hours, so a human is always available; symptom calls are handed to a nurse, not answered by the AI"
+        "In the first results published by the state, physicians agreed with 97% of the AI's renewal recommendations",
+        "The renewed agreement runs 12 months, and the company says 2027 is for testing how much less physician review the system can safely carry",
+        "Critics call it a step toward autonomous medical practice; supporters answer that renewals are guideline-based administrative work that currently just burns clinician time"
       ],
-      "why": "Phone lines are where sick oncology patients first reach the hospital: freeing nurses from scheduling calls could mean faster answers for patients with fever or new symptoms.",
-      "question": "Which of our phone lines or front-desk tasks would you trust an AI to answer first, and which never?",
+      "why": "Renewals are the perfect first test of clinical agents: high volume, low complexity, easy to audit. How Utah scales the human oversight down — gradually and with data, or not at all — is the part worth watching.",
+      "question": "Which parts of a renewal decision would you insist stay with a human, however good the AI gets?",
       "terms": [
-        { "term": "AI agent", "def": "AI that does a task step by step rather than only answering a question: here it holds a conversation, decides why the patient is calling and transfers the call. Agents act, so errors have consequences." }
+        { "term": "Regulatory sandbox", "def": "A program where a regulator lets a company test a new technology under supervision and lighter rules, in exchange for sharing the data. Utah's AI sandbox is the first in the US to let AI take part in a medical decision." }
       ]
     },
     {
-      "title": "Google releases MedGemma 2, a free medical AI that can look things up in the patient record",
-      "dek": "Google has published MedGemma 2, a free medical AI model that hospitals and developers can download and run on their own servers or even a laptop, built to search records, calculate scores and cite guidelines.",
-      "category": "Frontier",
-      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-      "source": "Google Research",
-      "date": "2026-12-03",
-      "evidence": { "level": 2, "label": "Vendor benchmark", "detail": "self-reported, no head-to-head vs closed models" },
-      "setting": "Tool for developers · EHR search · decision support",
-      "horizon": "Not clinical yet",
+      "title": "The FDA now calls medical AI 'Super Intelligence' — and its device list passed 1,700",
+      "dek": "Following a September executive order, US federal agencies must say 'Super Intelligence' (SI) instead of 'artificial intelligence'. The FDA's renamed list, updated December 9, now counts 1,709 authorised devices.",
+      "category": "Policy",
+      "url": "https://theimagingwire.com/2026/12/09/the-fda-updated-its-list-of-regulatory-authorizations/",
+      "source": "The Imaging Wire",
+      "date": "2026-12-09",
+      "evidence": { "level": 1, "label": "Policy change and list update", "detail": "naming only; no change to requirements" },
+      "setting": "All FDA-authorised AI devices",
+      "horizon": "In effect now (US federal documents)",
       "bullets": [
-        "Can pull data from the patient record, compute clinical scores with code, and quote the guideline passage it used so a clinician can check it",
-        "Google reports 86% on a test of record-searching tasks, vs 81% for its general model; the scores are self-reported",
-        "Google's own model card says it is not clinical-grade: hospitals must adapt and validate it before any use with patients"
+        "The change is terminology only: submission rules, standards and clinical requirements are unchanged, and companies may still use 'AI' in their own labelling",
+        "95 devices were added in the third quarter of 2026; about two-thirds of the list is radiology, with GE, Siemens and Philips the biggest names",
+        "Everywhere else — Europe included — regulators still say AI, so expect the new term only in US federal documents and FDA letters"
       ],
-      "why": "Free, locally run models make it realistic for a single hospital to build its own record-search or scoring assistant without sending data to a US cloud.",
-      "question": "If a free model can run inside our own network, what is still missing before we would use it at the bedside?",
+      "why": "Don't be thrown by an FDA letter about an 'SI-enabled device': it is the same category of tools, held to the same evidence standards, under a new name.",
+      "question": "Does a grander name change how clinicians or patients weigh these tools — or only how the paperwork reads?",
       "terms": [
-        { "term": "Open model", "def": "An AI model whose files are published, so anyone can download, inspect, adapt and run it on their own hardware for free, unlike ChatGPT or Claude, which you can only reach over the internet." }
+        { "term": "Executive order", "def": "A directive from the US president to federal agencies. This one (September 29) ordered agencies to adopt the new terminology in public communications; it does not change any law or regulation." }
+      ]
+    },
+    {
+      "title": "Mayo's nurses designed the AI tools they are now testing — including one that does disability paperwork",
+      "dek": "Mayo Clinic's chief nursing officer says five AI tools built from nurses' own ideas — picked from more than 450 submissions in an internal competition run with Microsoft — have moved into clinician testing, among them an assistant that drafts short-term disability and employment paperwork from the patient record.",
+      "category": "Product",
+      "url": "https://www.healthcareitnews.com/news/mayo-clinic-nurses-shape-future-their-own-ai",
+      "source": "Healthcare IT News",
+      "date": "2026-12-16",
+      "evidence": { "level": 1, "label": "Hospital-reported program", "detail": "tools in testing, no patient outcomes published yet" },
+      "setting": "Nursing · administrative workflows",
+      "horizon": "In testing (US)",
+      "bullets": [
+        "More than 450 proposals came from nurses, 33 made the semi-final, and nurses themselves chose the five now being built with Microsoft",
+        "The paperwork assistant aims to compress a task that takes days-to-weeks of handoffs into hours, with a human check and a physician sign-off built in",
+        "The chief nursing officer's argument: tools designed by the staff who do the work get adopted; tools imposed top-down get worked around"
+      ],
+      "why": "Nursing documentation is one of the biggest unaddressed burdens in the hospital — and this is a workable template for letting frontline staff, not vendors, decide what gets automated first.",
+      "question": "If we ran the same competition here, what would our nurses, doctors and secretaries submit?",
+      "terms": [
+        { "term": "Co-design", "def": "Building tools with the people who will use them, rather than for them. Mayo's version took it literally: the user community proposed, shortlisted and picked the ideas worth building." }
+      ]
+    },
+    {
+      "title": "New EU AI Act rules took effect this month — here's what actually applies to hospitals",
+      "dek": "Two things changed on 2 December: generative AI systems sold in the EU must mark their output as synthetic in a machine-readable form, and two practices are now banned outright. The heavier high-risk rules for clinical AI are still a year away.",
+      "category": "Policy",
+      "url": "https://www.regulation-ai.eu/en/blog/ai-act-2-december-2026-obligations-by-role/",
+      "source": "Regulation AI",
+      "date": "2026-12-02",
+      "evidence": { "level": 1, "label": "Regulation now in force", "detail": "transparency and prohibitions; high-risk duties deferred" },
+      "setting": "All AI used in EU healthcare",
+      "horizon": "In force now · high-risk rules from Dec 2027",
+      "bullets": [
+        "If your hospital uses a chatbot, scribe or summariser built on a generative model, its EU supplier must make the output detectably artificial — including systems already sold before August",
+        "The strict high-risk obligations for clinical AI (oversight, logging, documentation) were postponed to December 2027, and to August 2028 for AI inside regulated medical devices",
+        "Breaches of the new bans can cost up to €35m or 7% of turnover; national authorities enforce, not the EU itself"
+      ],
+      "why": "Most clinical AI tools are not yet caught by the heavy rules — but procurement teams should already be asking vendors about synthetic-content marking, and hospitals owe staff AI-literacy training now.",
+      "question": "Do we know which of our AI tools will count as high-risk, and who in our organisation owns that list?",
+      "terms": [
+        { "term": "High-risk AI system", "def": "Under the EU AI Act, AI used in ways that can materially affect health, safety or fundamental rights — which covers most clinical AI. It brings duties for both the vendor (provider) and the hospital (deployer): human oversight, record-keeping, transparency and logging." }
       ]
     }
   ],
   "briefs": [
     {
-      "title": "Humana and Ochsner test AI that can approve prior authorisation automatically",
+      "title": "FDA clears two more AI tools that rank CT scans by urgency",
       "category": "Product",
-      "url": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
-      "source": "Healthcare Dive",
-      "date": "2026-12-04",
-      "note": "US insurer Humana and Louisiana hospital system Ochsner use AI on both sides: one gathers the chart data, the other checks it against coverage rules, for spine surgery, pain injections and cardiac catheterisation."
+      "url": "https://markets.financialcontent.com/stocks/article/bizwire-2026-12-15-a2z-radiology-ai-expands-ct-triage-to-38-findings-with-fda-clearances-for-head-and-chest",
+      "source": "Business Wire",
+      "date": "2026-12-15",
+      "note": "a2z Radiology AI's head and chest triage tools bring its portfolio to five devices covering 38 findings across head, chest, abdomen and pelvis CT. They prioritise scans for the radiologist's reading order; each finding was cleared with its own performance testing."
     },
     {
-      "title": "AI screens patients for clinical trials during the visit",
-      "category": "Product",
-      "url": "https://www.globenewswire.com/news-release/2026/12/09/3418262/0/en/knowtex-brings-clinical-trials-to-the-exam-room-first-ai-tool-to-screen-and-match-patients-at-the-point-of-care.html",
-      "source": "Knowtex via GlobeNewswire",
-      "date": "2026-12-09",
-      "note": "Scribe start-up Knowtex says its tool checked 15,000+ patients against open trials in a month and found 400+ eligible. Company figures, not verified."
+      "title": "AbbVie partners with Latent Labs to design drugs from scratch with AI",
+      "category": "Frontier",
+      "url": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics",
+      "source": "AbbVie",
+      "date": "2026-12-10",
+      "note": "AbbVie scientists get access to the London company's AI models and agents for de novo design of new biologics across immunology, neuroscience and oncology — another sign pharma now treats AI-designed molecules as core R&D, not a side bet."
     },
     {
-      "title": "72% of US medical groups ask patients before using an AI scribe",
+      "title": "FDA publishes its 2026 report on 'non-device' health software",
       "category": "Policy",
-      "url": "https://www.mgma.com/mgma-stat/most-medical-groups-get-patient-consent-before-using-ai-scribes",
-      "source": "MGMA",
-      "date": "2026-12-01",
-      "note": "A poll of 318 practice leaders by MGMA, the US association of practice managers: 12% don't ask. Lawsuits over recordings without consent are pending in California."
+      "url": "https://content.govdelivery.com/accounts/USFDA/bulletins/435be04",
+      "source": "FDA",
+      "date": "2026-12-10",
+      "note": "The report reviews the risks and benefits of software functions Congress excluded from device regulation — including some clinical decision support and health-record software — the grey zone where many hospital AI tools live."
     }
   ],
   "signals": [
     {
-      "title": "A 'flight recorder' for medical AI",
-      "note": "A Harvard-led team across 54 institutions published MedLog in Nature: a free, standard way to log every decision an AI tool makes in a hospital. Tested in four health systems, it exposed behaviour even the developers had missed.",
-      "later": "If hospitals adopt a shared log, comparing AI tools and spotting drift becomes routine, which is exactly what the FDA's new monitoring effort needs.",
-      "url": "https://hms.harvard.edu/news/monitoring-medical-ai-real-world",
-      "source": "Harvard Medical School",
-      "date": "2026-12-08"
+      "title": "Hackers ran an AI agent against a rural hospital",
+      "note": "The New York Times reports the Anubis crew used an AI agent to steal records from Cameron Regional Medical Center in Missouri, demanded $800,000 and dumped the data on the dark web when it refused to pay; 14 of 21 criminal hacking crews it examined now use AI.",
+      "later": "If attackers automate like this, cyber defence becomes clinical safety infrastructure — and the AI systems hospitals are rushing to adopt enlarge the attack surface.",
+      "url": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
+      "source": "New York Times",
+      "date": "2026-12-16"
     },
     {
-      "title": "Nature Medicine asks: is medicine ready for AI that acts on its own?",
-      "note": "A feature on AI agents moving from drug discovery into hospital workflows, and the open questions about oversight, safety and who is accountable when one makes a mistake.",
-      "later": "Three of this week's stories are agents. Accountability rules will decide how far they get into direct patient care.",
-      "url": "https://www.nature.com/articles/s41591-026-04795-8",
-      "source": "Nature Medicine",
-      "date": "2026-12-03"
+      "title": "At Anthropic, AI agents now outnumber employees 8 to 1",
+      "note": "The company behind Claude published data on its own use of its agents: about 43,000 running at any time against 5,300 staff, with the share of work-week-or-longer tasks handled by agents rising from 4% to 70% in seven months.",
+      "later": "The report's hard problems were oversight, measurement and trust — the same problems Utah's prescription pilot is testing at clinical scale, just in a friendlier setting.",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "source": "Anthropic",
+      "date": "2026-12-15"
     }
   ],
   "glossary": [
-    { "term": "Prior authorisation", "def": "In the US, insurers must approve many tests and procedures before they happen. It delays care and costs clinicians hours each week, which is why it is a prime target for automation." }
+    { "term": "De novo design", "def": "Designing a new molecule or protein from first principles with AI, rather than searching through existing compounds. The output is still a candidate that has to survive ordinary clinical trials." }
   ],
-  "knownNames": ["GPT", "ChatGPT", "MGMA", "MedLog", "Harvard", "Mass General Brigham", "Duke", "Google", "GPT-5", "Nature", "Nature Medicine", "npj Digital Medicine"]
+  "knownNames": ["PATHFINDER", "NHS-Galleri", "NHS", "SI", "GE", "AbbVie", "Latent Labs", "Galleri", "Mayo", "Doctronic", "Grail", "Anthropic"]
 }

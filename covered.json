@@ -11,7 +11,17 @@
     "https://www.globenewswire.com/news-release/2026/12/09/3418262/0/en/knowtex-brings-clinical-trials-to-the-exam-room-first-ai-tool-to-screen-and-match-patients-at-the-point-of-care.html",
     "https://www.mgma.com/mgma-stat/most-medical-groups-get-patient-consent-before-using-ai-scribes",
     "https://hms.harvard.edu/news/monitoring-medical-ai-real-world",
-    "https://www.nature.com/articles/s41591-026-04795-8"
+    "https://www.nature.com/articles/s41591-026-04795-8",
+    "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+    "https://www.fiercehealthcare.com/ai-and-machine-learning/doctronic-renews-utah-ai-sandbox-deal-eyes-greater-ai-autonomy-2027",
+    "https://theimagingwire.com/2026/12/09/the-fda-updated-its-list-of-regulatory-authorizations/",
+    "https://www.healthcareitnews.com/news/mayo-clinic-nurses-shape-future-their-own-ai",
+    "https://www.regulation-ai.eu/en/blog/ai-act-2-december-2026-obligations-by-role/",
+    "https://markets.financialcontent.com/stocks/article/bizwire-2026-12-15-a2z-radiology-ai-expands-ct-triage-to-38-findings-with-fda-clearances-for-head-and-chest",
+    "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics",
+    "https://content.govdelivery.com/accounts/USFDA/bulletins/435be04",
+    "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
+    "https://www.anthropic.com/institute/scaling-agents"
   ],
   "weeks": {
     "2026-11-23": [
@@ -29,6 +39,18 @@
       "72% of US medical groups ask patients before using an AI scribe",
       "A 'flight recorder' for medical AI",
       "Nature Medicine asks: is medicine ready for AI that acts on its own?"
+    ],
+    "2026-12-14": [
+      "FDA approves the first blood test that screens for many cancers at once",
+      "Utah renews the first state program letting AI renew prescriptions",
+      "The FDA now calls medical AI 'Super Intelligence' — and its device list passed 1,700",
+      "Mayo's nurses designed the AI tools they are now testing — including one that does disability paperwork",
+      "New EU AI Act rules took effect this month — here's what actually applies to hospitals",
+      "FDA clears two more AI tools that rank CT scans by urgency",
+      "AbbVie partners with Latent Labs to design drugs from scratch with AI",
+      "FDA publishes its 2026 report on 'non-device' health software",
+      "Hackers ran an AI agent against a rural hospital",
+      "At Anthropic, AI agents now outnumber employees 8 to 1"
     ]
   }
 }
