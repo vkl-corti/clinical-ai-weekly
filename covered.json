@@ -21,7 +21,14 @@
     "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics",
     "https://content.govdelivery.com/accounts/USFDA/bulletins/435be04",
     "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
-    "https://www.anthropic.com/institute/scaling-agents"
+    "https://www.anthropic.com/institute/scaling-agents",
+    "https://www.nice.org.uk/guidance/gid-ta11958/documents/consultation-document-2",
+    "https://www.dr.dk/nyheder/indland/nu-rykker-kunstig-intelligens-helt-ind-under-huden-paa-danske-rygpatienter-som-turan",
+    "https://euperspectives.eu/2026/12/old-medical-device-certificates-expire-in-2027-eu-rushes-new-rules/",
+    "https://www.newswise.com/articles/uc-san-diego-health-leads-research-for-ai-in-heart-failure-treatment",
+    "https://www.thinkdigitalpartners.com/news/2026/12/11/patients-want-to-know-when-ai-is-used-in-nhs-care/",
+    "https://www.beckershospitalreview.com/hr/25000-kaiser-nurses-plan-strike-over-ai/",
+    "https://www.nursingtimes.net/workforce/survey-gives-snapshot-of-nurse-views-on-growing-ai-use-by-nhs-16-12-2026/"
   ],
   "weeks": {
     "2026-11-23": [
@@ -42,15 +49,19 @@
     ],
     "2026-12-14": [
       "FDA approves the first blood test that screens for many cancers at once",
+      "NICE backs two AI tools to help pathologists find prostate cancer in biopsies",
+      "Aarhus is first in the Nordics to operate with an AI-planned spine robot",
+      "EU Parliament votes to overhaul device rules, including how medical AI gets approved",
       "Utah renews the first state program letting AI renew prescriptions",
-      "The FDA now calls medical AI 'Super Intelligence' — and its device list passed 1,700",
+      "Grant for an AI ‘supervisor’ that double-checks AI heart failure advice",
+      "88% of UK patients want to be told when AI is used in their care",
       "Mayo's nurses designed the AI tools they are now testing — including one that does disability paperwork",
-      "New EU AI Act rules took effect this month — here's what actually applies to hospitals",
       "FDA clears two more AI tools that rank CT scans by urgency",
+      "The FDA now calls medical AI ‘Super Intelligence’, and its list passed 1,700 devices",
       "AbbVie partners with Latent Labs to design drugs from scratch with AI",
-      "FDA publishes its 2026 report on 'non-device' health software",
       "Hackers ran an AI agent against a rural hospital",
-      "At Anthropic, AI agents now outnumber employees 8 to 1"
+      "25,000 Kaiser nurses to strike over AI",
+      "Only 10% of NHS staff feel their workplace is ready for AI"
     ]
   }
 }

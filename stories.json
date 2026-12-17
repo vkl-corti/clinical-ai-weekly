@@ -8,8 +8,12 @@
       "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
       "source": "FDA",
       "date": "2026-12-15",
-      "evidence": { "level": 5, "label": "Regulatory approval", "detail": "based on PATHFINDER 2 (~35,000 adults) and the NHS-Galleri trial (>140,000)" },
-      "setting": "Cancer screening · symptom-free adults 50+",
+      "evidence": {
+        "level": 5,
+        "label": "Regulatory approval",
+        "detail": "based on PATHFINDER 2 (~35,000 adults) and the NHS-Galleri trial (>140,000)"
+      },
+      "setting": "US · Cancer screening · symptom-free adults 50+",
       "horizon": "Now (US, prescription only)",
       "bullets": [
         "It caught about a third of the cancers present: 35% in PATHFINDER 2, 32% in the NHS-Galleri trial, with better pick-up at later stages and for tumours with no routine screening test",
@@ -19,7 +23,89 @@
       "why": "Patients will ask about a 'cancer blood test'. The honest answer: a clear negative is reassuring but misses about two-thirds of cancers, and any positive starts a diagnostic work-up whose value depends on how carefully we use the test.",
       "question": "If a patient asks for this test, how would you explain what a negative result does — and does not — mean?",
       "terms": [
-        { "term": "Multi-cancer detection test", "def": "A blood test that screens for many cancers at once by spotting tumour DNA or other signals in the blood, instead of screening one cancer at a time (mammography, colonoscopy). Galleri is the first to be approved, not the first to exist." }
+        {
+          "term": "Multi-cancer detection test",
+          "def": "A blood test that screens for many cancers at once by spotting tumour DNA or other signals in the blood, instead of screening one cancer at a time (mammography, colonoscopy). Galleri is the first to be approved, not the first to exist."
+        }
+      ]
+    },
+    {
+      "title": "NICE backs two AI tools to help pathologists find prostate cancer in biopsies",
+      "dek": "NICE, England’s health technology assessment body, has issued draft guidance recommending Ibex Prostate and Paige Prostate Suite: software that scans digitised prostate biopsy slides and flags areas that may contain cancer for the pathologist.",
+      "category": "Regulation",
+      "url": "https://www.nice.org.uk/guidance/gid-ta11958/documents/consultation-document-2",
+      "source": "NICE",
+      "date": "2026-12-17",
+      "evidence": {
+        "level": 3,
+        "label": "Draft NICE appraisal",
+        "detail": "based on separate retrospective accuracy studies, e.g. 772 cases"
+      },
+      "setting": "UK · Pathology · prostate core-needle biopsies",
+      "horizon": "1–3 years",
+      "bullets": [
+        "In the studies NICE reviewed, cancer detection rose from 91% to 94% with Ibex and from 90% to 95% with Paige, compared with pathologists working alone",
+        "The pathologist still makes the diagnosis; five other AI tools NICE assessed are recommended for research use only",
+        "Consultation closes 21 January, final decision expected April 2027; experts warn that differing lab workflows and computer systems will slow the rollout"
+      ],
+      "why": "A few points more sensitivity in biopsy reading means fewer missed prostate cancers, and NICE verdicts are often a reference point for Nordic technology assessments.",
+      "question": "Would you want AI as a second reader on every biopsy, or only where pathologist capacity is short?",
+      "terms": [
+        {
+          "term": "NICE",
+          "def": "England’s independent body that decides whether the NHS should use a drug, device or test, weighing evidence and cost-effectiveness. Roughly comparable to the Danish Medicines Council (Medicinrådet), but it covers devices too."
+        }
+      ]
+    },
+    {
+      "title": "Aarhus is first in the Nordics to operate with an AI-planned spine robot",
+      "dek": "Aarhus University Hospital has started operating on back patients with a robot whose software uses AI to plan screw placement from a 3D scan. The surgeon approves the plan, and the robot arm holds the exact angle while the surgeon drills (DR).",
+      "category": "Product",
+      "url": "https://www.dr.dk/nyheder/indland/nu-rykker-kunstig-intelligens-helt-ind-under-huden-paa-danske-rygpatienter-som-turan",
+      "source": "DR",
+      "date": "2026-12-13",
+      "evidence": {
+        "level": 1,
+        "label": "News report",
+        "detail": "first patients, no outcome data yet"
+      },
+      "setting": "Denmark · Spine surgery · degenerative disease, disc herniation",
+      "horizon": "Now (Aarhus)",
+      "bullets": [
+        "AI proposes screw angles and placement from a 3D scan of the spine; the surgeon reviews and adjusts the plan on screen before operating",
+        "The surgeon still steers drill and screwdriver through the locked robot arm; operations take somewhat longer while staff learn the system",
+        "Fewer than ten such units exist in Europe; the same report says an AI risk tool for cancer surgery from Zealand University Hospital is spreading to seven more Danish hospitals"
+      ],
+      "why": "Screws placed millimetres from the spinal cord leave little room for error: AI planning aims to make placement more consistent, which matters for nerve injury and reoperation rates.",
+      "question": "What outcome data would you want before AI-planned surgery becomes standard rather than a showcase?",
+      "terms": []
+    },
+    {
+      "title": "EU Parliament votes to overhaul device rules, including how medical AI gets approved",
+      "dek": "The European Parliament adopted its position (492 votes to 42) on revising the EU Medical Device Regulation, the rulebook every AI tool used in European hospitals must pass before it can be sold.",
+      "category": "Policy",
+      "url": "https://euperspectives.eu/2026/12/old-medical-device-certificates-expire-in-2027-eu-rushes-new-rules/",
+      "source": "EU Perspectives",
+      "date": "2026-12-16",
+      "evidence": {
+        "level": 1,
+        "label": "Legislative vote",
+        "detail": "negotiating position, not yet law"
+      },
+      "setting": "EU · All specialties · any medical device incl. AI",
+      "horizon": "1–3 years",
+      "bullets": [
+        "Automatic five-year recertification would end, replaced by risk-based checks, aimed at the device shortages hospitals have faced since the rules took effect in 2021",
+        "AI devices should not be regulated twice, under both these rules and the EU AI Act, whose strict duties for AI in devices are already delayed to August 2028",
+        "Negotiations with EU health ministers start in early 2027; the new rules are unlikely to apply before 2028"
+      ],
+      "why": "These rules decide how fast, and on how much evidence, new AI tools reach Danish hospitals, and whether useful older devices vanish because recertifying them costs too much.",
+      "question": "Should medical AI face stricter evidence rules than other medical devices, or the same?",
+      "terms": [
+        {
+          "term": "CE mark & EU MDR",
+          "def": "The CE mark is EU market approval, granted under the Medical Device Regulation (MDR) after review by a notified body, a certified private assessor. Higher risk class (I to III) means more clinical evidence is required."
+        }
       ]
     },
     {
@@ -29,8 +115,12 @@
       "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/doctronic-renews-utah-ai-sandbox-deal-eyes-greater-ai-autonomy-2027",
       "source": "Fierce Healthcare",
       "date": "2026-12-16",
-      "evidence": { "level": 1, "label": "Pilot results reported by company and state", "detail": "small first-year sample, physician-reported agreement" },
-      "setting": "Primary care · renewals for chronic conditions",
+      "evidence": {
+        "level": 1,
+        "label": "Pilot results reported by company and state",
+        "detail": "small first-year sample, physician-reported agreement"
+      },
+      "setting": "US · Primary care · renewals for chronic conditions",
       "horizon": "Now (Utah only, US)",
       "bullets": [
         "In the first results published by the state, physicians agreed with 97% of the AI's renewal recommendations",
@@ -40,81 +130,53 @@
       "why": "Renewals are the perfect first test of clinical agents: high volume, low complexity, easy to audit. How Utah scales the human oversight down — gradually and with data, or not at all — is the part worth watching.",
       "question": "Which parts of a renewal decision would you insist stay with a human, however good the AI gets?",
       "terms": [
-        { "term": "Regulatory sandbox", "def": "A program where a regulator lets a company test a new technology under supervision and lighter rules, in exchange for sharing the data. Utah's AI sandbox is the first in the US to let AI take part in a medical decision." }
-      ]
-    },
-    {
-      "title": "The FDA now calls medical AI 'Super Intelligence' — and its device list passed 1,700",
-      "dek": "Following a September executive order, US federal agencies must say 'Super Intelligence' (SI) instead of 'artificial intelligence'. The FDA's renamed list, updated December 9, now counts 1,709 authorised devices.",
-      "category": "Policy",
-      "url": "https://theimagingwire.com/2026/12/09/the-fda-updated-its-list-of-regulatory-authorizations/",
-      "source": "The Imaging Wire",
-      "date": "2026-12-09",
-      "evidence": { "level": 1, "label": "Policy change and list update", "detail": "naming only; no change to requirements" },
-      "setting": "All FDA-authorised AI devices",
-      "horizon": "In effect now (US federal documents)",
-      "bullets": [
-        "The change is terminology only: submission rules, standards and clinical requirements are unchanged, and companies may still use 'AI' in their own labelling",
-        "95 devices were added in the third quarter of 2026; about two-thirds of the list is radiology, with GE, Siemens and Philips the biggest names",
-        "Everywhere else — Europe included — regulators still say AI, so expect the new term only in US federal documents and FDA letters"
-      ],
-      "why": "Don't be thrown by an FDA letter about an 'SI-enabled device': it is the same category of tools, held to the same evidence standards, under a new name.",
-      "question": "Does a grander name change how clinicians or patients weigh these tools — or only how the paperwork reads?",
-      "terms": [
-        { "term": "Executive order", "def": "A directive from the US president to federal agencies. This one (September 29) ordered agencies to adopt the new terminology in public communications; it does not change any law or regulation." }
-      ]
-    },
-    {
-      "title": "Mayo's nurses designed the AI tools they are now testing — including one that does disability paperwork",
-      "dek": "Mayo Clinic's chief nursing officer says five AI tools built from nurses' own ideas — picked from more than 450 submissions in an internal competition run with Microsoft — have moved into clinician testing, among them an assistant that drafts short-term disability and employment paperwork from the patient record.",
-      "category": "Product",
-      "url": "https://www.healthcareitnews.com/news/mayo-clinic-nurses-shape-future-their-own-ai",
-      "source": "Healthcare IT News",
-      "date": "2026-12-16",
-      "evidence": { "level": 1, "label": "Hospital-reported program", "detail": "tools in testing, no patient outcomes published yet" },
-      "setting": "Nursing · administrative workflows",
-      "horizon": "In testing (US)",
-      "bullets": [
-        "More than 450 proposals came from nurses, 33 made the semi-final, and nurses themselves chose the five now being built with Microsoft",
-        "The paperwork assistant aims to compress a task that takes days-to-weeks of handoffs into hours, with a human check and a physician sign-off built in",
-        "The chief nursing officer's argument: tools designed by the staff who do the work get adopted; tools imposed top-down get worked around"
-      ],
-      "why": "Nursing documentation is one of the biggest unaddressed burdens in the hospital — and this is a workable template for letting frontline staff, not vendors, decide what gets automated first.",
-      "question": "If we ran the same competition here, what would our nurses, doctors and secretaries submit?",
-      "terms": [
-        { "term": "Co-design", "def": "Building tools with the people who will use them, rather than for them. Mayo's version took it literally: the user community proposed, shortlisted and picked the ideas worth building." }
-      ]
-    },
-    {
-      "title": "New EU AI Act rules took effect this month — here's what actually applies to hospitals",
-      "dek": "Two things changed on 2 December: generative AI systems sold in the EU must mark their output as synthetic in a machine-readable form, and two practices are now banned outright. The heavier high-risk rules for clinical AI are still a year away.",
-      "category": "Policy",
-      "url": "https://www.regulation-ai.eu/en/blog/ai-act-2-december-2026-obligations-by-role/",
-      "source": "Regulation AI",
-      "date": "2026-12-02",
-      "evidence": { "level": 1, "label": "Regulation now in force", "detail": "transparency and prohibitions; high-risk duties deferred" },
-      "setting": "All AI used in EU healthcare",
-      "horizon": "In force now · high-risk rules from Dec 2027",
-      "bullets": [
-        "If your hospital uses a chatbot, scribe or summariser built on a generative model, its EU supplier must make the output detectably artificial — including systems already sold before August",
-        "The strict high-risk obligations for clinical AI (oversight, logging, documentation) were postponed to December 2027, and to August 2028 for AI inside regulated medical devices",
-        "Breaches of the new bans can cost up to €35m or 7% of turnover; national authorities enforce, not the EU itself"
-      ],
-      "why": "Most clinical AI tools are not yet caught by the heavy rules — but procurement teams should already be asking vendors about synthetic-content marking, and hospitals owe staff AI-literacy training now.",
-      "question": "Do we know which of our AI tools will count as high-risk, and who in our organisation owns that list?",
-      "terms": [
-        { "term": "High-risk AI system", "def": "Under the EU AI Act, AI used in ways that can materially affect health, safety or fundamental rights — which covers most clinical AI. It brings duties for both the vendor (provider) and the hospital (deployer): human oversight, record-keeping, transparency and logging." }
+        {
+          "term": "Regulatory sandbox",
+          "def": "A program where a regulator lets a company test a new technology under supervision and lighter rules, in exchange for sharing the data. Utah's AI sandbox is the first in the US to let AI take part in a medical decision."
+        }
       ]
     }
   ],
   "briefs": [
+    {
+      "title": "Grant for an AI ‘supervisor’ that double-checks AI heart failure advice",
+      "category": "Frontier",
+      "url": "https://www.newswise.com/articles/uc-san-diego-health-leads-research-for-ai-in-heart-failure-treatment",
+      "source": "UC San Diego Health via Newswise",
+      "date": "2026-12-14",
+      "note": "The US health research agency gave UC San Diego Health up to $5.4m to build, with Harvard and Anthropic, an AI that checks treatment advice against heart failure guidelines. A 3-year project; nothing is built yet."
+    },
+    {
+      "title": "88% of UK patients want to be told when AI is used in their care",
+      "category": "Policy",
+      "url": "https://www.thinkdigitalpartners.com/news/2026/12/11/patients-want-to-know-when-ai-is-used-in-nhs-care/",
+      "source": "THINK Digital Partners",
+      "date": "2026-12-11",
+      "note": "A survey of 542 people by the charity Patients Association and AI scribe company Heidi: support for AI depends on being told and on clinicians staying in charge."
+    },
+    {
+      "title": "Mayo's nurses designed the AI tools they are now testing — including one that does disability paperwork",
+      "category": "Product",
+      "url": "https://www.healthcareitnews.com/news/mayo-clinic-nurses-shape-future-their-own-ai",
+      "source": "Healthcare IT News",
+      "date": "2026-12-16",
+      "note": "Mayo Clinic picked five tools from 450+ nurse proposals and is building them with Microsoft, including one that drafts disability paperwork from the record, with a physician sign-off."
+    },
     {
       "title": "FDA clears two more AI tools that rank CT scans by urgency",
       "category": "Product",
       "url": "https://markets.financialcontent.com/stocks/article/bizwire-2026-12-15-a2z-radiology-ai-expands-ct-triage-to-38-findings-with-fda-clearances-for-head-and-chest",
       "source": "Business Wire",
       "date": "2026-12-15",
-      "note": "a2z Radiology AI's head and chest triage tools bring its portfolio to five devices covering 38 findings across head, chest, abdomen and pelvis CT. They prioritise scans for the radiologist's reading order; each finding was cleared with its own performance testing."
+      "note": "a2z Radiology AI’s head CT (bleeds, midline shift) and chest CT (pneumothorax, effusions) tools put urgent scans first in the radiologist’s list. They do not diagnose. US only."
+    },
+    {
+      "title": "The FDA now calls medical AI ‘Super Intelligence’, and its list passed 1,700 devices",
+      "category": "Policy",
+      "url": "https://theimagingwire.com/2026/12/09/the-fda-updated-its-list-of-regulatory-authorizations/",
+      "source": "The Imaging Wire",
+      "date": "2026-12-09",
+      "note": "A US executive order renamed the term in federal documents; requirements are unchanged and Europe still says AI. About two-thirds of the devices are in radiology."
     },
     {
       "title": "AbbVie partners with Latent Labs to design drugs from scratch with AI",
@@ -123,14 +185,6 @@
       "source": "AbbVie",
       "date": "2026-12-10",
       "note": "AbbVie scientists get access to the London company's AI models and agents for de novo design of new biologics across immunology, neuroscience and oncology — another sign pharma now treats AI-designed molecules as core R&D, not a side bet."
-    },
-    {
-      "title": "FDA publishes its 2026 report on 'non-device' health software",
-      "category": "Policy",
-      "url": "https://content.govdelivery.com/accounts/USFDA/bulletins/435be04",
-      "source": "FDA",
-      "date": "2026-12-10",
-      "note": "The report reviews the risks and benefits of software functions Congress excluded from device regulation — including some clinical decision support and health-record software — the grey zone where many hospital AI tools live."
     }
   ],
   "signals": [
@@ -143,16 +197,50 @@
       "date": "2026-12-16"
     },
     {
-      "title": "At Anthropic, AI agents now outnumber employees 8 to 1",
-      "note": "The company behind Claude published data on its own use of its agents: about 43,000 running at any time against 5,300 staff, with the share of work-week-or-longer tasks handled by agents rising from 4% to 70% in seven months.",
-      "later": "The report's hard problems were oversight, measurement and trust — the same problems Utah's prescription pilot is testing at clinical scale, just in a friendlier setting.",
-      "url": "https://www.anthropic.com/institute/scaling-agents",
-      "source": "Anthropic",
-      "date": "2026-12-15"
+      "title": "25,000 Kaiser nurses to strike over AI",
+      "note": "Nurses at 22 Kaiser Permanente facilities in California plan to strike from 21 December, demanding contract limits on AI, data protection and protection from liability for AI errors.",
+      "later": "Clinician unions are starting to write AI rules into contracts. Similar demands could reach Nordic collective agreements as AI enters wards here.",
+      "url": "https://www.beckershospitalreview.com/hr/25000-kaiser-nurses-plan-strike-over-ai/",
+      "source": "Becker’s Hospital Review",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Only 10% of NHS staff feel their workplace is ready for AI",
+      "note": "A survey of 687 NHS England staff by Skills for Health, the UK health workforce body: 85% think AI could threaten their job security to some degree.",
+      "later": "Staff confidence and training, not the technology, may be what limits AI rollout in public health systems like ours.",
+      "url": "https://www.nursingtimes.net/workforce/survey-gives-snapshot-of-nurse-views-on-growing-ai-use-by-nhs-16-12-2026/",
+      "source": "Nursing Times",
+      "date": "2026-12-16"
     }
   ],
   "glossary": [
-    { "term": "De novo design", "def": "Designing a new molecule or protein from first principles with AI, rather than searching through existing compounds. The output is still a candidate that has to survive ordinary clinical trials." }
+    {
+      "term": "De novo design",
+      "def": "Designing a new molecule or protein from first principles with AI, rather than searching through existing compounds. The output is still a candidate that has to survive ordinary clinical trials."
+    }
   ],
-  "knownNames": ["PATHFINDER", "NHS-Galleri", "NHS", "SI", "GE", "AbbVie", "Latent Labs", "Galleri", "Mayo", "Doctronic", "Grail", "Anthropic"]
+  "knownNames": [
+    "PATHFINDER",
+    "NHS-Galleri",
+    "NHS",
+    "SI",
+    "GE",
+    "AbbVie",
+    "Latent Labs",
+    "Galleri",
+    "Mayo",
+    "Doctronic",
+    "Grail",
+    "Anthropic",
+    "Harvard",
+    "UC San Diego",
+    "DR",
+    "Kaiser Permanente",
+    "Aarhus University Hospital",
+    "Zealand University Hospital",
+    "Microsoft",
+    "Mayo Clinic",
+    "FDA",
+    "UC"
+  ]
 }
